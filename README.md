@@ -1,4 +1,4 @@
-# 🚀 HNG13 Frontend Stage 0 – Profile Card
+# 🚀 HNG13 Frontend Stage 1– Profile Card
 
 A simple, accessible, and responsive profile card built with **HTML**, **CSS**, and **Vanilla JavaScript**.
 
@@ -18,12 +18,12 @@ A simple, accessible, and responsive profile card built with **HTML**, **CSS**, 
 
 ## 🔗 Live Demo
 
-[https://hng-frontend-profile.netlify.app/](https://hng-frontend-profile.netlify.app/)
+hngfrontned1.netlify.app
 
 ## 📁 How to Run
 
 ```bash
-git clone https://github.com/Jamal-09/hng_frontend_0.git
+https://github.com/AdelereKehinde/portfolioCard2
 cd hng_frontend_0
 open index.html
 ```
@@ -32,7 +32,8 @@ open index.html
 
 Connect with me:
 
-- 📧 Email: napg.adekunle@gmail.com
-- 🌈 Slack: Jamal-09
+- 📧 Email: adelerekehinde01@gmail.com
+- 🌈 Slack: Kehinde
 
-### Built with 💻 & ❤️ by Jamal
+### Built with 💻 & ❤️ by Kehinde
+
